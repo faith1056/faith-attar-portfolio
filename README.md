@@ -1,34 +1,35 @@
-# Faith Abbah Attar - Portfolio
+# Faith Abbah Attar | Portfolio
 
-A static portfolio website (HTML, CSS, JavaScript). No build step and no dependencies.
+Personal portfolio website of Faith Abbah Attar, an aspiring AI engineer building Python and web projects.
 
-## Files
-- `index.html` - page content
-- `style.css` - styling
-- `script.js` - mobile menu and automatic footer year
+**Live site:** https://faith1056.github.io/faith-attar-portfolio/
 
-## Run locally (terminal)
-    cd my-portfolio
-    python3 -m http.server 8000
-Then open http://localhost:8000 in your browser. You can also just double-click `index.html`.
+## About
 
-## Publish with GitHub Pages (terminal, from inside the my-portfolio folder)
-1. Create an empty public repository on GitHub named `faith-attar-portfolio` (or `faith1056.github.io` for the shorter address https://faith1056.github.io).
-2. Run:
+I build practical software that solves real problems, with projects in Python spanning command-line tools, web applications and AI-assisted systems. I'm working toward a career as an AI Engineer and am open to opportunities where I can contribute, collaborate and keep growing.
 
-        git init
-        git add .
-        git commit -m "Add portfolio website"
-        git branch -M main
-        git remote add origin https://github.com/faith1056/faith-attar-portfolio.git
-        git push -u origin main
+## Featured projects
 
-3. On GitHub: repository Settings > Pages > Source: "Deploy from a branch" > Branch: `main`, folder `/ (root)` > Save.
-4. After a minute or two the site is live at https://faith1056.github.io/faith-attar-portfolio/
+- **[CampusFlow AI Help Desk](https://github.com/faith1056/Campusflow-Ai-Help-desk)**: Flask web app that gives AI-powered troubleshooting steps for campus IT issues and tracks them as tickets.
+- **[CodeTime](https://github.com/faith1056/codetime)**: tracks coding time, emails time-spent reports and supports alarms for planned coding sessions.
 
-## Maintaining the portfolio
-- Add each new project as a card in the Projects section of `index.html` (copy an existing card).
-- Describe only what the project really does; check the README before writing.
-- Move skills from "Still learning" to "Currently using" only when you use them in real work.
-- Add real screenshots only of your own running projects.
-- Re-check that every GitHub link still opens.
+The site also includes the Campus Resource Management System, Food Ordering System, Jara Market, Mystery Island, Python Learning Journey and CampusFlow.
+
+## Built with
+
+HTML, CSS and JavaScript. No frameworks, build tools or external dependencies.
+
+## Run locally
+
+```
+git clone https://github.com/faith1056/faith-attar-portfolio.git
+cd faith-attar-portfolio
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000 in a browser, or open `index.html` directly.
+
+## Contact
+
+- Email: faithattar10@gmail.com
+- GitHub: https://github.com/faith1056
