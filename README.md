@@ -2,7 +2,7 @@
 
 Personal portfolio website of Faith Abbah Attar, an aspiring AI engineer building Python and web projects.
 
-**Live site:** https://faith1056.github.io/faith-attar-portfolio/
+**Live site:** https://faith-attar-portfolio.onrender.com
 
 ## About
 
